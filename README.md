@@ -13,7 +13,8 @@ The question is what sets the width of the shear band that forms during an earth
 <p align="center">
  <img src="figures/png/figure1.png" alt="Tectonic setting, fault-zone shear element and the slip spectrum" width="85%">
 </p>
-<p align="center"><em>Fig. 1. (a) A strike-slip fault and the arctangent profile of interseismic velocity across it. (b) A fluid-saturated fault element under shear, in which pore pressure <code>p_f</code> counteracts the normal stress. (c) The thickness of the deforming zone across the slip spectrum, from tectonic loading through slow slip to dynamic rupture.</em></p>
+
+**Figure 1. Fault-zone localization across the slip spectrum.** **a**, Right-lateral strike-slip fault (red) and interseismic velocity across it, which varies as $\arctan(y/D)$ with distance $y$ from the fault and locking depth $D$ (Savage and Burford, 1973), between $-V_p/2$ and $+V_p/2$. **b**, Mechanical setting of the fault zone. Plate motion loads it in shear, the shear stress $\tau$ and total normal stress $\sigma$ act on the slip plane, and pore fluids at pressure $p_f$ reduce the effective normal stress that sets frictional strength. **c**, Deformation profiles across the fault zone narrow as the slip rate increases, from tectonic loading (grey, ~cm/yr) to slow slip (blue, ~m/day), earthquake nucleation (yellow, ~m/h) and dynamic rupture (red, ~m/s).
 
 ---
 
@@ -54,6 +55,8 @@ For $k=10^{-18}\ \mathrm{m^2}$ and $p_\mathrm{eff}=20$ MPa this gives 55 m at $1
 <p align="center">
  <img src="figures/png/figure10.png" alt="Measured against predicted shear-band thickness" width="90%">
 </p>
+
+**Figure 10. Band thickness in the dynamic simulations compared with the stability prediction.** Circles show the reference simulation ($k=10^{-18}$ m²) and squares the simulation with $k=4\times10^{-18}$ m². **a**, Inflection width $h$ against the slip rate across the band, $V=\int\dot\gamma\,\mathrm{d}y$ (symbols), and prediction $\kappa\lambda_c$ from the same time slices (lines). **b**, Measured against predicted thickness, with the 1:1 line. $\kappa=1.32$ is fitted on the reference simulation only.
 
 ---
 
@@ -213,6 +216,8 @@ $\ell_p$ is the distance over which Darcy flow can exchange fluid in the time th
 
 <p align="center"><img src="figures/png/figure3.png" alt="1D steady-state Couette reduction" width="70%"></p>
 
+**Figure 3. Steady-state Couette reduction and the pressure-decay length.** For steady state ($\partial/\partial t=0$), invariance along strike ($\partial/\partial x=0$) and no vertical solid velocity, a layer of thickness $H$ sheared by opposite boundary velocities carries a uniform shear stress $\tau$ and total pressure $p^{\,t}$. Gradients in effective pressure $p_{\mathrm{eff}}=p^{\,t}-p^{\,f}$ are balanced by Darcy flow and viscous compaction over the length $\ell_p$.
+
 ### 2. Linear stability analysis and the cutoff wavelength
 
 At uniform total pressure the pore pressure obeys
@@ -275,11 +280,15 @@ A layer 40 km thick is sheared by boundary velocities $\mp10^{-9}$ m/s. The grid
 
 <p align="center"><img src="figures/png/figure2.png" alt="1D model setup and grid resolution" width="60%"></p>
 
+**Figure 2. Model setup and grid.** **a**, One-dimensional fault-zone model in a deforming porous medium, sheared by opposite boundary velocities. Pore pressure, compaction, dilatancy and plastic strain evolve within the fault core, and porosity is held fixed in the coefficients. **b**, Grid spacing across the domain, from 50 µm at the fault center to 1.4 km at the edges.
+
 ### Failure of rate-and-state friction in a continuum (Fig. 4)
 
 A layer 5 cm thick is sheared at 1 cm/s on uniform grids of 125, 62.5, 50 and 31.25 µm. On every grid the band ends in a single cell, and its half-slip width equals the grid spacing at 0.5 m/s.
 
 <p align="center"><img src="figures/png/figure4.png" alt="RSF collapse onto one grid cell" width="90%"></p>
+
+**Figure 4. Grid-scale localization with rate-and-state friction.** A uniformly discretized layer 5 cm thick is sheared at 1 cm s⁻¹ from steady state with $L=20$ µm (Sec. 4.1). **a**, Normalized strain-rate profiles $\dot\gamma/\dot\gamma_{\max}$ at increasing slip rate $V$ across the layer, for $\Delta y=50$ µm. **b**, Profiles at $V=0.5$ m s⁻¹ for four grid spacings, with grid nodes marked. On every grid the strain rate concentrates in one cell. **c**, Half-slip width $h_{50}$ against $V$. Dotted lines mark the grid spacing of each simulation.
 
 ### Localization with rate-strengthening visco-plasticity (Fig. 5)
 
@@ -287,11 +296,15 @@ The reference simulation localizes from interseismic loading to a dynamic band. 
 
 <p align="center"><img src="figures/png/figure5.png" alt="Localization in the reference simulation" width="75%"></p>
 
+**Figure 5. Spontaneous localization in the poromechanical model.** **a**, Profiles of $\dot\gamma\,\Delta y_{\min}$ across the whole domain at three times ($t_1$–$t_3$) spanning tectonic loading, localization and dynamic rupture, with $\Delta y_{\min}=50$ µm. Away from the center the three profiles nearly coincide. **b**, Central 2 cm. The band narrows but remains wider than the grid spacing (mesh tests in Fig. 6). **c**, Normalized strain-rate profiles at five snapshots, with grid nodes marked, against the distance from the band center divided by the inflection width $h$ of each snapshot (1.7 m, 20 mm, 5.0 mm, 0.65 mm and 0.27 mm). Unlike the rate-and-state case (Fig. 4c), the band remains resolved. **d**, Fluid pressure for the same snapshots, normalized by its range in the window and offset horizontally.
+
 ### Mesh convergence and control simulations (Fig. 6)
 
 With minimum grid spacings of 100, 50 and 25 µm, the width carrying 90% of the slip just below the peak is 0.65, 0.58 and 0.57 mm. Removing fluid acceleration changes nothing. Without the pore-pressure feedback on strength the layer creeps steadily and does not localize.
 
 <p align="center"><img src="figures/png/figure6.png" alt="Mesh convergence and controls" width="90%"></p>
+
+**Figure 6. Tests of the dynamic band.** **a**, Normalized strain-rate profiles at a slip rate across the band of $V=0.2$ m s⁻¹ for $\Delta y_{\min}=100$ (light grey, squares), 50 (dark grey, circles) and 25 µm (black, triangles), with grid nodes marked. **b**, Inflection width $h$ (solid) and integral width $h_{90}$ (dashed) against $V$. Below $V\approx10^{-2}$ m s⁻¹, $h_{90}$ reflects the broad interseismic profile. **c**, Slip rate across the layer against time for the reference simulation (black), without fluid acceleration in Darcy's law (grey dashed) and with strength independent of pore pressure (blue) (Sec. 4.4). The dotted line marks the loading rate.
 
 ### Steady-state Couette solutions (Fig. 7)
 
@@ -299,15 +312,21 @@ The stress–velocity response is non-monotonic. The steady band width depends o
 
 <p align="center"><img src="figures/png/figure7.png" alt="Couette steady-state results" width="80%"></p>
 
+**Figure 7. Steady-state Couette solutions.** **a**, Pore-pressure excess $p_f$ across the normalized half-layer $y/y_\mathrm{size}$ (0 at the drained boundary, 1 at the band center) for increasing imposed velocity $V$ (color). In normalized units the pressurized zone widens above $V\approx10^{-5}$ m s⁻¹ because $y_\mathrm{size}\propto V^{-1/2}$ (Sec. 4.5). **b**, Shear strain rate $\dot\gamma=\mathrm{d}v_x/\mathrm{d}y$, with black ticks at the distance $\ell_p$ (Eq. 19) from the band center. **c**, Yield stress $\sigma_Y$. **d**, Compaction viscosity $\eta_\phi$. Profiles in a–d are from the sweep in which $y_\mathrm{size}\propto V^{-1/2}$. **e**, Steady shear stress against $V$ for the sweep (filled circles) and for fixed half-layers of 1 m (squares) and 31.6 m (triangles). **f**, Velocity-transition width for the same cases, and half-layer thickness of the sweep (dashed line).
+
 ### Numerical test of the dispersion relation (Fig. 8)
 
 Single sinusoidal pore-pressure modes in a homogeneously yielding layer. The growth rate changes sign at 1067 m⁻¹, 1.1% above the predicted cutoff.
 
 <p align="center"><img src="figures/png/figure8.png" alt="Measured dispersion relation" width="90%"></p>
 
+**Figure 8. Numerical test of the dispersion relation.** **a**, Amplitude of the pore-pressure perturbation on the imposed mode, normalized by its initial value, for eight wavenumbers. Each curve is the difference between a perturbed and an unperturbed simulation of a homogeneously yielding layer (5 cm thick, 801 nodes, $10^{-2}$ m s⁻¹). The grey band marks the fitting window. **b**, Fitted growth rates (circles), Eq. 27 at fixed total pressure (line) and predictions with the vertical momentum balance of Appendix A (crosses). The inset shows the cutoffs predicted at fixed total pressure (1055 m⁻¹, solid) and with vertical momentum (1048 m⁻¹, dashed), and measured cutoff (1067 m⁻¹, dotted).
+
 ### Structure of the dispersion relation (Fig. 9)
 
 <p align="center"><img src="figures/png/figure9.png" alt="Dispersion relation" width="85%"></p>
+
+**Figure 9. Linear stability analysis.** **a**, Growth rate $\Gamma$ against wavenumber $q$. Perturbations with $q>q_c$ decay and those with $q<q_c$ grow, and $\ell_c=1/q_c$. **b**, Inverse cutoff wavenumber $\ell_c$ and weakening rate $W$ against storativity $S$. The growth rate scales as $1/S$, whereas $\ell_c$ is independent of $S$. **c**, $\ell_c$ against compaction viscosity, $\ell_c\propto\sqrt{\eta^{\phi}}$ at fixed $\Lambda_w$ (Eq. 29). **d**, Weakening number $\Lambda_w$ against effective pressure. Homogeneous states with $\Lambda_w>0$ are locally unstable, and in a finite layer growth also requires admissible modes with $q<q_c$.
 
 ### Measured against predicted thickness (Fig. 10)
 
@@ -319,13 +338,19 @@ Permeability alone gives either fast events or decaying transients. Increasing t
 
 <p align="center"><img src="figures/png/figure11.png" alt="Permeability and dilatancy scans" width="85%"></p>
 
+**Figure 11. Fast earthquakes, creep and slow slip.** Slip rate across the band, $V=\int\dot\gamma\,\mathrm{d}y$, against time (a, c) and its largest recorded value (b, d). **a, b**, Permeability scan, $k=1$–$10\times10^{-18}$ m². Simulations either exceed 0.05 m s⁻¹ or remain below three times the loading rate. **c, d**, Dilatancy scan at $k=10^{-18}$ m², labeled by the dilation angle $\psi$ at 60 MPa effective pressure. The largest slip rate decreases over five orders of magnitude as $\psi$ increases. The simulation at $\psi=0.583^\circ$ was run through its peak, and those at $1.91^\circ$ and $4.89^\circ$ creep at the loading rate (outside d). Circles mark simulations that passed their peak, and triangles simulations still accelerating at their end (lower bounds). The shaded band covers slow-slip rates, $10^{-8}$–$10^{-4}$ m s⁻¹, and the dotted line marks the loading rate. **e**, Inflection width $h$ against $V$ during the acceleration, up to the largest recorded $V$ (open circles). The dotted line shows $h\propto V^{-1}$, and the diamond the first crossing of $10^{-7}$ m s⁻¹ at $\psi=0.583^\circ$ ($h=34$ m). **f**, Normalized strain-rate profiles at the largest recorded $V$ for $\psi=0.408^\circ$ to $0.583^\circ$.
+
 ### Predicted thickness and its uncertainty (Fig. 12)
 
 <p align="center"><img src="figures/png/figure12.png" alt="Predicted thickness against slip rate" width="90%"></p>
 
+**Figure 12. Predicted band thickness and exhumed fault zones.** **a**, Thickness from Eq. 33 with $\kappa=1.32$, and $\tau$ and $\Lambda_w$ computed at each slip rate, for four permeabilities and effective pressures of 2 MPa (solid) and 20 MPa (dashed). Grey boxes mark principal slip zones (PSZ) of exhumed faults, 1 mm to 1 cm (Chester and Chester, 2000; Savage and Rowe, 2024), and cataclastic networks (CN) of the Dent Blanche Thrust, 10–100 m (Angiboust et al., 2015), placed at assumed slip rates. Dotted lines mark mean strain rates $V/h$ of $10^{-5}$ and $10^{-3}$ s⁻¹ inferred for slow earthquakes (Oncken et al., 2022). **b**, Sensitivity of $h$ at $V=1$ m s⁻¹ to $m$, the reference strain rate, effective pressure and permeability, relative to the reference case ($k=10^{-18}$ m², $p_{\mathrm{eff}}=2$ MPa, $m=0.03$, $h_{\mathrm{ref}}=0.046$ mm).
+
 ### Mechanism (Fig. 13)
 
 <p align="center"><img src="figures/png/figure13.png" alt="Strain localization and dynamic rupture" width="65%"></p>
+
+**Figure 13. Mechanism of dynamic localization in a fluid-saturated fault zone.** A rupture propagates along the fault (red) and radiates seismic waves. Below the fault, the width of the active shear zone (colored band) is set by effective-stress weakening and pore-fluid diffusion. The left panel shows slip-rate profiles across the fault zone for increasing peak slip rate, from slow slip ($\log_{10}V_{\rm max}\approx-7$) to coseismic ($\log_{10}V_{\rm max}\approx-2$). The inset shows the stress and pore-pressure cycle at a point swept by the rupture front.
 
 ---
 
