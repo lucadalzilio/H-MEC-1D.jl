@@ -29,10 +29,18 @@ def _place_letters(fig):
     if not _pending: return
     r = fig.canvas.get_renderer()
     sc = fig.get_tightbbox(r).width / TEXTWIDTH_IN      # figure units per printed unit
+    xs = {}
     for ax, s in _pending:
         labs = [t for t in ax.get_yticklabels() + [ax.yaxis.label] if t.get_text() and t.get_visible()]
-        x0 = min(t.get_window_extent(r).transformed(fig.dpi_scale_trans.inverted()).x0 for t in labs) if labs \
+        xs[ax] = min(t.get_window_extent(r).transformed(fig.dpi_scale_trans.inverted()).x0 for t in labs) if labs \
              else ax.get_position().x0 * fig.get_figwidth()
+    # letters of panels in the same column share the leftmost position, so they line up
+    col = {}
+    for ax, _ in _pending:
+        k = round(ax.get_position().x0, 3)
+        col[k] = min(col.get(k, xs[ax]), xs[ax])
+    for ax, s in _pending:
+        x0 = col[round(ax.get_position().x0, 3)]
         top = ax.get_position().y1 * fig.get_figheight()
         fig.text(x0 / fig.get_figwidth(), (top + LETTER_GAP*sc/72) / fig.get_figheight(), s,
                  fontsize=LETTER_PT*sc, va='baseline', ha='left', color='#010101',
